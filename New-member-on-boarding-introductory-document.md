@@ -1,1 +1,1 @@
-New members can immediately start using gecko directly from GitHub. They should start by using the demo data to get used how the software works.
+New members can immediately start using gecko directly from GitHub. They should start by using the demo data to get used to how the software works.
