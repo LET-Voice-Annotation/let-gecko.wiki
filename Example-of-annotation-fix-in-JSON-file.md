@@ -1,4 +1,5 @@
-One of the early segments is
+One of the early segments is:
+
 Segment Time: 10.78 - 14.04 (3.26s)
 
 This course is all about m aking a great impression in the workplace.
