@@ -7,7 +7,7 @@ line breaks and indenting for easier reading. Don't try to do this manually ther
 
 ## Gecko
 Gecko has been forked and customize as part of the LET-Voice-Annotation project. You can download the repository using git or as a .zip 
-file and run it on your own personal computer MacOS, Windows or Linux. It is also available on the LET webserver at: [https://let.rmati.ca/gecko]
+file and run it on your own personal computer MacOS, Windows or Linux. It is also available on the LET webserver at: [https://let.rmati.ca/gecko](https://let.rmati.ca/gecko)
 
 ## Git
 We are using GitHub primarily to manange the revisions of the JSON files, but is is also where Gecko itself is being developed so 
